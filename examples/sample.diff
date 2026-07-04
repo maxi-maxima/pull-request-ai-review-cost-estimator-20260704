@@ -1,0 +1,3 @@
+diff --git a/app.py b/app.py
++++ b/app.py
++def hello(): return "world"
